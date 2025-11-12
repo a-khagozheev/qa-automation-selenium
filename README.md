@@ -1,2 +1,2 @@
 # qa-automation-selenium
-Test repository for QA-automation on Selenium (python)
+This is a QA automation test repository for file storage https://stepik.org/course/575/
